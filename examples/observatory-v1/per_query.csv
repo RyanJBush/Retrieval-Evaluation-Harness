@@ -1,0 +1,43 @@
+method,query_id,query_text,k,status,n_relevant,n_returned,recall,rr
+bm25,q01,ALM-71,1,scored,1,5,1.0,1.0
+bm25,q01,ALM-71,3,scored,1,5,1.0,1.0
+bm25,q01,ALM-71,5,scored,1,5,1.0,1.0
+bm25,q02,CAL-19,1,scored,1,5,1.0,1.0
+bm25,q02,CAL-19,3,scored,1,5,1.0,1.0
+bm25,q02,CAL-19,5,scored,1,5,1.0,1.0
+bm25,q03,How can an astronomer get a slot to use the instrument?,1,scored,1,5,1.0,1.0
+bm25,q03,How can an astronomer get a slot to use the instrument?,3,scored,1,5,1.0,1.0
+bm25,q03,How can an astronomer get a slot to use the instrument?,5,scored,1,5,1.0,1.0
+bm25,q04,Moisture has clouded the front optics. How do I clear the view?,1,scored,1,5,0.0,0.0
+bm25,q04,Moisture has clouded the front optics. How do I clear the view?,3,scored,1,5,0.0,0.0
+bm25,q04,Moisture has clouded the front optics. How do I clear the view?,5,scored,1,5,1.0,0.25
+bm25,q05,Who handles finding a replacement when I cannot work my assigned evening?,1,scored,1,5,1.0,1.0
+bm25,q05,Who handles finding a replacement when I cannot work my assigned evening?,3,scored,1,5,1.0,1.0
+bm25,q05,Who handles finding a replacement when I cannot work my assigned evening?,5,scored,1,5,1.0,1.0
+bm25,q06,How much does a visitor bus ticket cost?,1,no_judged_relevant,0,5,,
+bm25,q06,How much does a visitor bus ticket cost?,3,no_judged_relevant,0,5,,
+bm25,q06,How much does a visitor bus ticket cost?,5,no_judged_relevant,0,5,,
+bm25,q07,Where may students borrow a portable spectrometer?,1,no_judged_relevant,0,5,,
+bm25,q07,Where may students borrow a portable spectrometer?,3,no_judged_relevant,0,5,,
+bm25,q07,Where may students borrow a portable spectrometer?,5,no_judged_relevant,0,5,,
+embedding,q01,ALM-71,1,scored,1,5,0.0,0.0
+embedding,q01,ALM-71,3,scored,1,5,1.0,0.5
+embedding,q01,ALM-71,5,scored,1,5,1.0,0.5
+embedding,q02,CAL-19,1,scored,1,5,1.0,1.0
+embedding,q02,CAL-19,3,scored,1,5,1.0,1.0
+embedding,q02,CAL-19,5,scored,1,5,1.0,1.0
+embedding,q03,How can an astronomer get a slot to use the instrument?,1,scored,1,5,1.0,1.0
+embedding,q03,How can an astronomer get a slot to use the instrument?,3,scored,1,5,1.0,1.0
+embedding,q03,How can an astronomer get a slot to use the instrument?,5,scored,1,5,1.0,1.0
+embedding,q04,Moisture has clouded the front optics. How do I clear the view?,1,scored,1,5,1.0,1.0
+embedding,q04,Moisture has clouded the front optics. How do I clear the view?,3,scored,1,5,1.0,1.0
+embedding,q04,Moisture has clouded the front optics. How do I clear the view?,5,scored,1,5,1.0,1.0
+embedding,q05,Who handles finding a replacement when I cannot work my assigned evening?,1,scored,1,5,1.0,1.0
+embedding,q05,Who handles finding a replacement when I cannot work my assigned evening?,3,scored,1,5,1.0,1.0
+embedding,q05,Who handles finding a replacement when I cannot work my assigned evening?,5,scored,1,5,1.0,1.0
+embedding,q06,How much does a visitor bus ticket cost?,1,no_judged_relevant,0,5,,
+embedding,q06,How much does a visitor bus ticket cost?,3,no_judged_relevant,0,5,,
+embedding,q06,How much does a visitor bus ticket cost?,5,no_judged_relevant,0,5,,
+embedding,q07,Where may students borrow a portable spectrometer?,1,no_judged_relevant,0,5,,
+embedding,q07,Where may students borrow a portable spectrometer?,3,no_judged_relevant,0,5,,
+embedding,q07,Where may students borrow a portable spectrometer?,5,no_judged_relevant,0,5,,

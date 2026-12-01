@@ -322,3 +322,19 @@ comparable.
 
 See `data/synthetic/CHECKSUMS.md`: `FIXTURE.sha256` is authoritative; the legacy `SHA256SUMS` is unexplained evidence that
 does not match the fixture.
+## Blind-labeled observatory fixture
+
+A separate Codex reviewer labeled all 56 pairs before inspecting any rankings.
+Five of seven questions had a judged answer. Both no-answer queries remain in
+the rankings and latency measurements and are excluded from quality averages.
+
+| CPU method | Recall@1 | Recall@3 | Recall@5 | MRR@5 | Median / p95 search (ms) |
+|---|---:|---:|---:|---:|---:|
+| BM25 | 0.8 | 0.8 | 1.0 | 0.85 | 0.157 / 0.273 |
+| MiniLM | 0.8 | 1.0 | 1.0 | 0.90 | 17.628 / 22.776 |
+
+Each method made 140 timed searches. These timings describe this Windows run.
+Use the standard evaluation command with `--dataset data/observatory-v1 --out-dir runs/observatory`.
+The [complete judgments](data/observatory-v1/README.md), [per-query results](examples/observatory-v1/per_query.csv),
+[per-query repeated search latency](examples/observatory-v1/latency.csv) and
+[run for the offline viewer](examples/observatory-v1/run.json) preserve the comparison.

@@ -1,0 +1,17 @@
+method,scope,query_id,n_samples,median_ns,p95_ns
+bm25,overall,,140,156550.0,273000.0
+bm25,query,q01,20,100600.0,
+bm25,query,q02,20,98350.0,
+bm25,query,q03,20,218850.0,
+bm25,query,q04,20,216150.0,
+bm25,query,q05,20,202400.0,
+bm25,query,q06,20,151550.0,
+bm25,query,q07,20,140950.0,
+embedding,overall,,140,17628400.0,22776100.0
+embedding,query,q01,20,19314500.0,
+embedding,query,q02,20,17270400.0,
+embedding,query,q03,20,20173250.0,
+embedding,query,q04,20,19013800.0,
+embedding,query,q05,20,17543900.0,
+embedding,query,q06,20,15556300.0,
+embedding,query,q07,20,15662050.0,
